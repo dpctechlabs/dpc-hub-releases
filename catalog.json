@@ -3,22 +3,26 @@
   "brand": "DPC Tech Labs",
   "website": "https://dpctechlabs.com",
   "whatsapp": "https://wa.me/18296516327",
-  "updatedAt": "2026-12-31T23:31:14",
+  "updatedAt": "2026-12-31T23:40:51",
   "githubRepo": "dpctechlabs/dpc-hub-releases",
   "catalogUrl": "https://raw.githubusercontent.com/dpctechlabs/dpc-hub-releases/main/catalog.json",
   "hubSelf": {
     "pc": {
-      "version": "1.1.1",
-      "versionCode": 3,
-      "downloadUrl": "https://github.com/dpctechlabs/dpc-hub-releases/releases/download/dpc-hub-pc-v1.1.1/DPC_TECH_LABS_HUB_Setup_1.1.1.exe",
-      "notes": "v1.1.1: Nuevo icono azul distintivo PC HUB + interfaz Microsoft Store."
+      "version": "1.2.0",
+      "versionCode": 4,
+      "minVersionCode": 4,
+      "mandatory": true,
+      "downloadUrl": "https://github.com/dpctechlabs/dpc-hub-releases/releases/download/dpc-hub-pc-v1.2.0/DPC_TECH_LABS_HUB_Setup_1.2.0.exe",
+      "notes": "v1.2.0: Actualizaciones obligatorias y avisos automáticos para todos los programas de PC."
     },
     "android": {
       "packageId": "com.dptechlabs.hub",
-      "version": "1.1.2",
-      "versionCode": 4,
-      "downloadUrl": "https://github.com/dpctechlabs/dpc-hub-releases/releases/download/dpc-hub-android-v1.1.2/DPC_Tech_Labs_Hub_v1.1.2_API36.apk",
-      "notes": "v1.1.2: Nuevo icono verde distintivo STORE + Google Play primero y APK directo."
+      "version": "1.2.0",
+      "versionCode": 5,
+      "minVersionCode": 5,
+      "mandatory": true,
+      "downloadUrl": "https://github.com/dpctechlabs/dpc-hub-releases/releases/download/dpc-hub-android-v1.2.0/DPC_Tech_Labs_Hub_v1.2.0_API36.apk",
+      "notes": "v1.2.0: Actualizaciones obligatorias y avisos automáticos para todos los juegos y apps Android."
     }
   },
   "items": [
@@ -51,7 +55,9 @@
       ],
       "shortDesc": "Juego infantil para aprender a leer con voces de caricatura y canciones.",
       "optInUrl": "https://play.google.com/apps/testing/com.dptechlabs.pequemundos",
-      "testerGroupUrl": "https://groups.google.com/g/dptechlabs-testers"
+      "testerGroupUrl": "https://groups.google.com/g/dptechlabs-testers",
+      "mandatory": true,
+      "minVersionCode": 4
     },
     {
       "id": "deadhorizon-android",
@@ -82,7 +88,9 @@
       ],
       "shortDesc": "Supervivencia 3D Vulkan con combate mocap, aldea y 10 zonas.",
       "optInUrl": "https://play.google.com/apps/testing/com.dptechlabs.deadhorizon",
-      "testerGroupUrl": "https://groups.google.com/g/dptechlabs-testers"
+      "testerGroupUrl": "https://groups.google.com/g/dptechlabs-testers",
+      "mandatory": true,
+      "minVersionCode": 4
     },
     {
       "id": "daly-aventura",
@@ -113,7 +121,9 @@
       ],
       "shortDesc": "Plataformas 2D con 10 mundos, 100 niveles, jefes y disparo de maíz.",
       "optInUrl": "https://play.google.com/apps/testing/com.daly.aventura",
-      "testerGroupUrl": "https://groups.google.com/g/dptechlabs-testers"
+      "testerGroupUrl": "https://groups.google.com/g/dptechlabs-testers",
+      "mandatory": true,
+      "minVersionCode": 7
     },
     {
       "id": "que-falta-3d",
@@ -144,7 +154,9 @@
       ],
       "shortDesc": "Puzzle 3D de observación y memoria con 4,000 niveles y vestuario.",
       "optInUrl": "https://play.google.com/apps/testing/com.dptechlabs.quefalta3d",
-      "testerGroupUrl": "https://groups.google.com/g/dptechlabs-testers"
+      "testerGroupUrl": "https://groups.google.com/g/dptechlabs-testers",
+      "mandatory": true,
+      "minVersionCode": 22
     },
     {
       "id": "pizphone-pos-android",
@@ -175,7 +187,9 @@
       ],
       "shortDesc": "Punto de Venta móvil, inventario y taller sincronizado con PC.",
       "optInUrl": "https://play.google.com/apps/testing/com.pizphone.repair",
-      "testerGroupUrl": "https://groups.google.com/g/dptechlabs-testers"
+      "testerGroupUrl": "https://groups.google.com/g/dptechlabs-testers",
+      "mandatory": true,
+      "minVersionCode": 605
     },
     {
       "id": "pizphone-prestamos-android",
@@ -204,7 +218,9 @@
           "downloadUrl": "https://sgflcbupzmcsyxswsbln.supabase.co/storage/v1/object/public/releases/PIZPHONE_PRESTAMOS_ANDROID_v0.5.104.apk"
         }
       ],
-      "shortDesc": "Cartera de préstamos, cuotas, cobros en ruta y DataPréstamos."
+      "shortDesc": "Cartera de préstamos, cuotas, cobros en ruta y DataPréstamos.",
+      "mandatory": true,
+      "minVersionCode": 604
     },
     {
       "id": "pizphone-salud-android",
@@ -233,7 +249,9 @@
           "downloadUrl": "https://sgflcbupzmcsyxswsbln.supabase.co/storage/v1/object/public/releases/PIZPHONE_SALUD_ANDROID_v0.5.104.apk"
         }
       ],
-      "shortDesc": "Expedientes clínicos, agenda de citas y facturación médica."
+      "shortDesc": "Expedientes clínicos, agenda de citas y facturación médica.",
+      "mandatory": true,
+      "minVersionCode": 604
     },
     {
       "id": "pizphone-pc",
@@ -262,7 +280,9 @@
           "downloadUrl": "https://sgflcbupzmcsyxswsbln.supabase.co/storage/v1/object/public/releases/PIZPHONE_REPAIR_SOFTWARE_ADMINISTRATIVO_Setup_0.5.120.exe"
         }
       ],
-      "shortDesc": "Suite 3-en-1 Windows: POS, Préstamos y Centros Médicos ESC/POS."
+      "shortDesc": "Suite 3-en-1 Windows: POS, Préstamos y Centros Médicos ESC/POS.",
+      "mandatory": true,
+      "minVersionCode": 5120
     },
     {
       "id": "dpc-tools-pc",
@@ -291,7 +311,9 @@
           "downloadUrl": "https://github.com/dpctechlabs/dpc-hub-releases/releases/download/dpc-tools-pc-v1.2.0/DPC_TOOLS_PRO_Setup_1.2.0.exe"
         }
       ],
-      "shortDesc": "Suite USB para talleres: drivers, test hardware, Apple IPSW y flasheo."
+      "shortDesc": "Suite USB para talleres: drivers, test hardware, Apple IPSW y flasheo.",
+      "mandatory": true,
+      "minVersionCode": 120
     },
     {
       "id": "kingkong-sintetic-pc",
@@ -320,7 +342,9 @@
           "downloadUrl": "https://github.com/dpctechlabs/dpc-hub-releases/releases/download/kingkong-sintetic-pc-v1.1.0/KINGKONG_SINTETIC_INDICE_Setup_1.1.0.exe"
         }
       ],
-      "shortDesc": "Bot algorítmico 24/7 con IA para índices sintéticos en cTrader."
+      "shortDesc": "Bot algorítmico 24/7 con IA para índices sintéticos en cTrader.",
+      "mandatory": true,
+      "minVersionCode": 110
     },
     {
       "id": "deadhorizon-pc",
@@ -349,7 +373,9 @@
           "downloadUrl": "https://github.com/dpctechlabs/dpc-hub-releases/releases/download/deadhorizon-pc-v5.2.0/DEADHORIZON_SHELTER_Setup_5.2.0.exe"
         }
       ],
-      "shortDesc": "Supervivencia 3D Vulkan para Windows PC con aldea y combate mocap."
+      "shortDesc": "Supervivencia 3D Vulkan para Windows PC con aldea y combate mocap.",
+      "mandatory": true,
+      "minVersionCode": 520
     },
     {
       "id": "dragon-proccess-pc",
@@ -378,7 +404,9 @@
           "downloadUrl": "https://github.com/dpctechlabs/dpc-hub-releases/releases/download/dragon-proccess-pc-v1.7.4/Dragon_Proccess_V1_Setup.exe"
         }
       ],
-      "shortDesc": "Plataforma técnica Windows con validación SHA-256 en la nube."
+      "shortDesc": "Plataforma técnica Windows con validación SHA-256 en la nube.",
+      "mandatory": true,
+      "minVersionCode": 174
     }
   ]
 }
