@@ -3,26 +3,26 @@
   "brand": "DPC Tech Labs",
   "website": "https://dpctechlabs.com",
   "whatsapp": "https://wa.me/18296516327",
-  "updatedAt": "2026-12-31T23:40:51",
+  "updatedAt": "2027-01-01T14:45:05",
   "githubRepo": "dpctechlabs/dpc-hub-releases",
   "catalogUrl": "https://raw.githubusercontent.com/dpctechlabs/dpc-hub-releases/main/catalog.json",
   "hubSelf": {
     "pc": {
-      "version": "1.2.0",
-      "versionCode": 4,
-      "minVersionCode": 4,
-      "mandatory": true,
-      "downloadUrl": "https://github.com/dpctechlabs/dpc-hub-releases/releases/download/dpc-hub-pc-v1.2.0/DPC_TECH_LABS_HUB_Setup_1.2.0.exe",
-      "notes": "v1.2.0: Actualizaciones obligatorias y avisos automáticos para todos los programas de PC."
-    },
-    "android": {
-      "packageId": "com.dptechlabs.hub",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "versionCode": 5,
       "minVersionCode": 5,
       "mandatory": true,
-      "downloadUrl": "https://github.com/dpctechlabs/dpc-hub-releases/releases/download/dpc-hub-android-v1.2.0/DPC_Tech_Labs_Hub_v1.2.0_API36.apk",
-      "notes": "v1.2.0: Actualizaciones obligatorias y avisos automáticos para todos los juegos y apps Android."
+      "downloadUrl": "https://github.com/dpctechlabs/dpc-hub-releases/releases/download/dpc-hub-pc-v1.2.1/DPC_TECH_LABS_HUB_Setup_1.2.1.exe",
+      "notes": "v1.2.1: Botón 'Ver Video Demo' integrado con YouTube Dpc Tech labs + actualizaciones obligatorias."
+    },
+    "android": {
+      "packageId": "com.dptechlabs.hub",
+      "version": "1.2.1",
+      "versionCode": 6,
+      "minVersionCode": 6,
+      "mandatory": true,
+      "downloadUrl": "https://github.com/dpctechlabs/dpc-hub-releases/releases/download/dpc-hub-android-v1.2.1/DPC_Tech_Labs_Hub_v1.2.1_API36.apk",
+      "notes": "v1.2.1: Botón 'Ver Video Demo en YouTube' integrado en fichas + actualizaciones obligatorias."
     }
   },
   "items": [
