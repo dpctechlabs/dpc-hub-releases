@@ -1,0 +1,374 @@
+{
+  "schemaVersion": 1,
+  "brand": "DPC Tech Labs",
+  "website": "https://dpctechlabs.com",
+  "whatsapp": "https://wa.me/18296516327",
+  "updatedAt": "2026-12-31T22:40:34",
+  "githubRepo": "dpctechlabs/dpc-hub-releases",
+  "catalogUrl": "https://dpctechlabs.com/hub-catalog.json",
+  "hubSelf": {
+    "pc": {
+      "version": "1.0.0",
+      "versionCode": 1,
+      "downloadUrl": "https://dpctechlabs.com/descargar?id=dpc-hub-pc",
+      "notes": "Lanzamiento oficial de DPC Tech Labs Hub para Windows PC."
+    },
+    "android": {
+      "packageId": "com.dptechlabs.hub",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "downloadUrl": "https://dpctechlabs.com/descargar?id=dpc-hub-android",
+      "notes": "Lanzamiento oficial de DPC Tech Labs Store para Android."
+    }
+  },
+  "items": [
+    {
+      "id": "pequemundos",
+      "name": "PequeMundos: Aprende a Leer",
+      "platform": "android",
+      "category": "juegos",
+      "badge": "NUEVO v1.3.0 • INFANTIL",
+      "version": "1.3.0",
+      "versionCode": 4,
+      "packageId": "com.dptechlabs.pequemundos",
+      "sizeMb": 22.95,
+      "priceHint": "Gratis • Apto Familias",
+      "summary": "Juego educativo infantil con 264 voces neurales de caricatura (Leo, Mía o Dúo), canciones interactivas (1-2-3 repite conmigo, ABC, vocales, colores y animales), perfil adaptativo por edad y 7 módulos con niveles 1-3.",
+      "changelog": "v1.3.0: Voces alegres de niño y niña de caricatura, 5 canciones musicales interactivas, anuncio de cada modo y permisos Familias limpios.",
+      "iconUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/web/media/pequemundos-icon.png",
+      "coverUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/web/media/pequemundos-cover.jpg",
+      "downloadUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/PequeMundos_v1.3.0_API36.apk",
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.dptechlabs.pequemundos",
+      "featured": true,
+      "adFree": false,
+      "releases": [
+        {
+          "version": "1.3.0",
+          "versionCode": 4,
+          "date": "2026-12-31",
+          "downloadUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/PequeMundos_v1.3.0_API36.apk"
+        },
+        {
+          "version": "1.2.0",
+          "versionCode": 3,
+          "date": "2026-12-31",
+          "downloadUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/PequeMundos_v1.2.0_API36.apk"
+        }
+      ]
+    },
+    {
+      "id": "deadhorizon-android",
+      "name": "Deadhorizon: Shelter (Android 3D)",
+      "platform": "android",
+      "category": "juegos",
+      "badge": "3D VULKAN • v5.2.0",
+      "version": "5.2.0",
+      "versionCode": 4,
+      "packageId": "com.dptechlabs.deadhorizon",
+      "sizeMb": 43.85,
+      "priceHint": "Gratis",
+      "summary": "Supervivencia y acción 3D en Vulkan Mobile con controles táctiles 360°, creador de avatar 3D renovado, combate mocap, construcción de aldea y 10 zonas.",
+      "changelog": "v5.2.0: Controles táctiles 360° mejorados, avatar 3D renovado, recompensas y optimización API 36.",
+      "iconUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/web/media/deadhorizon-icon.png",
+      "coverUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/web/media/deadhorizon-cover.jpg",
+      "downloadUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/DEADHORIZON_SHELTER_v5.2.0_Android.apk",
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.dptechlabs.deadhorizon",
+      "featured": true,
+      "adFree": false,
+      "releases": [
+        {
+          "version": "5.2.0",
+          "versionCode": 4,
+          "date": "2026-12-31",
+          "downloadUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/DEADHORIZON_SHELTER_v5.2.0_Android.apk"
+        },
+        {
+          "version": "5.1.0",
+          "versionCode": 3,
+          "date": "2026-12-31",
+          "downloadUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/DEADHORIZON_SHELTER_v5.1.0_Android.apk"
+        }
+      ]
+    },
+    {
+      "id": "daly-aventura",
+      "name": "Daly: La Gran Aventura",
+      "platform": "android",
+      "category": "juegos",
+      "badge": "PLATAFORMAS 2D • v2.4.0",
+      "version": "2.4.0",
+      "versionCode": 7,
+      "packageId": "com.daly.aventura",
+      "sizeMb": 13.77,
+      "priceHint": "Gratis",
+      "summary": "10 mundos, 100 niveles, 10 jefes épicos, 6 cuevas ocultas, disparo de maíz y controles multi-touch nativos fluidos.",
+      "changelog": "v2.4.0: Recompensas gratuitas en tienda (+60 monedas) y optimización Android 16 (API 36).",
+      "iconUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/web/media/daly-icon.png",
+      "coverUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/web/media/daly-cover.jpg",
+      "downloadUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/DalyAventura_v2.4.0_API36.apk",
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.daly.aventura",
+      "featured": true,
+      "adFree": false,
+      "releases": [
+        {
+          "version": "2.4.0",
+          "versionCode": 7,
+          "date": "2026-12-31",
+          "downloadUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/DalyAventura_v2.4.0_API36.apk"
+        }
+      ]
+    },
+    {
+      "id": "que-falta-3d",
+      "name": "¿Qué Falta? 3D",
+      "platform": "android",
+      "category": "juegos",
+      "badge": "PUZZLE 3D • v1.8.1",
+      "version": "1.8.1",
+      "versionCode": 22,
+      "packageId": "com.dptechlabs.quefalta3d",
+      "sizeMb": 40.07,
+      "priceHint": "Gratis",
+      "summary": "Torre de 10 mundos, 4,000 niveles de observación, diferencias, lógica y memoria visual + vestuario 3D con 330 prendas y 40 mascotas.",
+      "changelog": "v1.8.1: Play Billing 8.0.0, monetización AdMob oficial y optimización Android 16 (API 36).",
+      "iconUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/web/media/quefalta-icon.png",
+      "coverUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/web/media/quefalta-cover.jpg",
+      "downloadUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/QueFalta3D_v1.8.0_Android.apk",
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.dptechlabs.quefalta3d",
+      "featured": false,
+      "adFree": false,
+      "releases": [
+        {
+          "version": "1.8.1",
+          "versionCode": 22,
+          "date": "2026-12-31",
+          "downloadUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/QueFalta3D_v1.8.0_Android.apk"
+        }
+      ]
+    },
+    {
+      "id": "pizphone-pos-android",
+      "name": "Pizphone Repair — POS y Taller",
+      "platform": "android",
+      "category": "talleres",
+      "badge": "🟢 P VERDE • SIN ANUNCIOS",
+      "version": "0.5.105",
+      "versionCode": 605,
+      "packageId": "com.pizphone.repair",
+      "sizeMb": 14.5,
+      "priceHint": "15 Días Gratis • Suscripción",
+      "summary": "Punto de Venta móvil sincronizado en vivo con Pizphone PC: productos, reparaciones, sin inventario, clientes mayoristas e impresión térmica.",
+      "changelog": "v0.5.105: Ventas sin inventario, clientes mayoristas automáticos y sincronización multi-sucursal.",
+      "iconUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/web/media/pizphone-pos-icon.png",
+      "coverUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/web/media/pizphone-pos-cover.jpg",
+      "downloadUrl": "https://sgflcbupzmcsyxswsbln.supabase.co/storage/v1/object/public/releases/PIZPHONE_REPAIR_ANDROID_v0.5.105.apk",
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.pizphone.repair",
+      "featured": true,
+      "adFree": true,
+      "releases": [
+        {
+          "version": "0.5.105",
+          "versionCode": 605,
+          "date": "2026-12-30",
+          "downloadUrl": "https://sgflcbupzmcsyxswsbln.supabase.co/storage/v1/object/public/releases/PIZPHONE_REPAIR_ANDROID_v0.5.105.apk"
+        }
+      ]
+    },
+    {
+      "id": "pizphone-prestamos-android",
+      "name": "Pizphone Préstamos (Android)",
+      "platform": "android",
+      "category": "talleres",
+      "badge": "🔵 P AZUL • SIN ANUNCIOS",
+      "version": "0.5.104",
+      "versionCode": 604,
+      "packageId": "com.pizphone.prestamos",
+      "sizeMb": 14.2,
+      "priceHint": "15 Días Gratis • Suscripción",
+      "summary": "App dedicada a Préstamos, cuotas, abonos, intereses, cobranzas en ruta y buró DataPréstamos sincronizada con PC.",
+      "changelog": "v0.5.104: App independiente instalable junto a POS y Salud.",
+      "iconUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/web/media/pizphone-fin-icon.png",
+      "coverUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/web/media/pizphone-fin-cover.jpg",
+      "downloadUrl": "https://sgflcbupzmcsyxswsbln.supabase.co/storage/v1/object/public/releases/PIZPHONE_PRESTAMOS_ANDROID_v0.5.104.apk",
+      "playStoreUrl": "",
+      "featured": false,
+      "adFree": true,
+      "releases": [
+        {
+          "version": "0.5.104",
+          "versionCode": 604,
+          "date": "2026-12-30",
+          "downloadUrl": "https://sgflcbupzmcsyxswsbln.supabase.co/storage/v1/object/public/releases/PIZPHONE_PRESTAMOS_ANDROID_v0.5.104.apk"
+        }
+      ]
+    },
+    {
+      "id": "pizphone-salud-android",
+      "name": "Pizphone Salud — Centros Médicos",
+      "platform": "android",
+      "category": "talleres",
+      "badge": "🩷 P ROSADO • SIN ANUNCIOS",
+      "version": "0.5.104",
+      "versionCode": 604,
+      "packageId": "com.pizphone.salud",
+      "sizeMb": 14.2,
+      "priceHint": "15 Días Gratis • Suscripción",
+      "summary": "App dedicada a Centros Médicos y consultorios: expedientes clínicos, agenda de citas, médicos y facturación.",
+      "changelog": "v0.5.104: App independiente instalable junto a POS y Préstamos.",
+      "iconUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/web/media/pizphone-sal-icon.png",
+      "coverUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/web/media/pizphone-sal-cover.jpg",
+      "downloadUrl": "https://sgflcbupzmcsyxswsbln.supabase.co/storage/v1/object/public/releases/PIZPHONE_SALUD_ANDROID_v0.5.104.apk",
+      "playStoreUrl": "",
+      "featured": false,
+      "adFree": true,
+      "releases": [
+        {
+          "version": "0.5.104",
+          "versionCode": 604,
+          "date": "2026-12-30",
+          "downloadUrl": "https://sgflcbupzmcsyxswsbln.supabase.co/storage/v1/object/public/releases/PIZPHONE_SALUD_ANDROID_v0.5.104.apk"
+        }
+      ]
+    },
+    {
+      "id": "pizphone-pc",
+      "name": "Pizphone Repair Software (PC)",
+      "platform": "windows",
+      "category": "talleres",
+      "badge": "POS + PRÉSTAMOS + SALUD",
+      "version": "0.5.120",
+      "versionCode": 5120,
+      "exeHint": "Pizphone",
+      "sizeMb": 38.0,
+      "priceHint": "15 Días Gratis • Multi-Sucursal",
+      "summary": "Suite administrativa empresarial 3-en-1 para Windows: Punto de Venta POS, Talleres, Préstamos/DataPréstamos y Centros Médicos con impresión térmica ESC/POS.",
+      "changelog": "v0.5.120: Impresión térmica ESC/POS negro puro 58/80mm, ventas sin inventario y clientes mayoristas.",
+      "iconUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/web/media/pizphone-pos-icon.png",
+      "coverUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/web/media/pizphone-pc-cover.jpg",
+      "downloadUrl": "https://sgflcbupzmcsyxswsbln.supabase.co/storage/v1/object/public/releases/PIZPHONE_REPAIR_SOFTWARE_ADMINISTRATIVO_Setup_0.5.120.exe",
+      "pageUrl": "https://pizphone.dpctechlabs.com",
+      "featured": true,
+      "adFree": true,
+      "releases": [
+        {
+          "version": "0.5.120",
+          "versionCode": 5120,
+          "date": "2026-12-30",
+          "downloadUrl": "https://sgflcbupzmcsyxswsbln.supabase.co/storage/v1/object/public/releases/PIZPHONE_REPAIR_SOFTWARE_ADMINISTRATIVO_Setup_0.5.120.exe"
+        }
+      ]
+    },
+    {
+      "id": "dpc-tools-pc",
+      "name": "DPC Tools Pro Edition",
+      "platform": "windows",
+      "category": "talleres",
+      "badge": "TALLERES USB • v1.2.0",
+      "version": "1.2.0",
+      "versionCode": 120,
+      "exeHint": "DPC_Tools_Pro",
+      "sizeMb": 36.62,
+      "priceHint": "Desde $7 USD / 7d",
+      "summary": "Suite todo-en-1 para técnicos de celulares: drivers USB en 1 clic, Test Automático USB con QR, Apple IPSW, Samsung ODIN, Fastboot/MTK/EDL, respaldo y modos.",
+      "changelog": "v1.2.0: Asistente automático de drivers USB, motor Apple IPSW y centro de modos en 1 clic.",
+      "iconUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/web/media/dpctools-icon.png",
+      "coverUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/web/media/dpctools-cover.jpg",
+      "downloadUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/DPC_TOOLS_PRO_Setup_1.2.0.exe",
+      "pageUrl": "https://dpctools.dpctechlabs.com",
+      "featured": true,
+      "adFree": true,
+      "releases": [
+        {
+          "version": "1.2.0",
+          "versionCode": 120,
+          "date": "2026-12-30",
+          "downloadUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/DPC_TOOLS_PRO_Setup_1.2.0.exe"
+        }
+      ]
+    },
+    {
+      "id": "kingkong-sintetic-pc",
+      "name": "KingKong Sintetic Indice (cTrader)",
+      "platform": "windows",
+      "category": "trading",
+      "badge": "BOT 24/7 + IA • v1.1.0",
+      "version": "1.1.0",
+      "versionCode": 110,
+      "exeHint": "KingKong_Sintetic",
+      "sizeMb": 39.44,
+      "priceHint": "Alquiler Quincenal / Mensual",
+      "summary": "Bot algorítmico 24/7 para índices sintéticos en TopFX cTrader (Boom300, Crash300, VolatilityX, StormX) con SMC + IA, puente local y calendario P/L.",
+      "changelog": "v1.1.0: Interfaz centralizada sin scroll, puente cBot local asíncrono y calendario mensual P/L.",
+      "iconUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/web/media/kingkong-sintetic-icon.png",
+      "coverUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/web/media/kingkong-sintetic-cover.jpg",
+      "downloadUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/KINGKONG_SINTETIC_INDICE_Setup_1.1.0.exe",
+      "pageUrl": "https://kingkong.dpctechlabs.com",
+      "featured": true,
+      "adFree": true,
+      "releases": [
+        {
+          "version": "1.1.0",
+          "versionCode": 110,
+          "date": "2026-12-31",
+          "downloadUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/KINGKONG_SINTETIC_INDICE_Setup_1.1.0.exe"
+        }
+      ]
+    },
+    {
+      "id": "deadhorizon-pc",
+      "name": "Deadhorizon: Shelter (PC Windows)",
+      "platform": "windows",
+      "category": "juegos",
+      "badge": "JUEGO PC 3D • v5.2.0",
+      "version": "5.2.0",
+      "versionCode": 520,
+      "exeHint": "DEADHORIZON_SHELTER",
+      "sizeMb": 39.45,
+      "priceHint": "Gratis (Windows 64-bit)",
+      "summary": "Supervivencia 3D post-apocalíptica en Godot 4.4 Vulkan Forward+: rayos de sol dorados, combate mocap, construcción de aldea y 10 zonas globales.",
+      "changelog": "v5.2.0: Paridad multiplataforma con Android, mejoras de controles 360° y creador de avatar 3D.",
+      "iconUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/web/media/deadhorizon-icon.png",
+      "coverUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/web/media/deadhorizon-cover.jpg",
+      "downloadUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/DEADHORIZON_SHELTER_Setup_5.2.0.exe",
+      "pageUrl": "https://dpctechlabs.com/juegos",
+      "featured": true,
+      "adFree": true,
+      "releases": [
+        {
+          "version": "5.2.0",
+          "versionCode": 520,
+          "date": "2026-12-31",
+          "downloadUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/DEADHORIZON_SHELTER_Setup_5.2.0.exe"
+        }
+      ]
+    },
+    {
+      "id": "dragon-proccess-pc",
+      "name": "Dragon Proccess V1",
+      "platform": "windows",
+      "category": "talleres",
+      "badge": "CLOUD SHA-256 • v1.7.4",
+      "version": "1.7.4",
+      "versionCode": 174,
+      "exeHint": "Dragon_Proccess",
+      "sizeMb": 21.79,
+      "priceHint": "Alquiler 24h a 1 Año",
+      "summary": "Plataforma técnica de escritorio con verificación criptográfica SHA-256 en la nube y biblioteca de recursos técnicos.",
+      "changelog": "v1.7.4: Validación SHA-256 segura y licenciamiento cloud.",
+      "iconUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/web/media/dragon-icon.png",
+      "coverUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/web/media/dragon-cover.jpg",
+      "downloadUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/Dragon_Proccess_V1_Setup.exe",
+      "pageUrl": "https://dpctechlabs.com/herramientas",
+      "featured": false,
+      "adFree": true,
+      "releases": [
+        {
+          "version": "1.7.4",
+          "versionCode": 174,
+          "date": "2026-12-17",
+          "downloadUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/Dragon_Proccess_V1_Setup.exe"
+        }
+      ]
+    }
+  ]
+}
