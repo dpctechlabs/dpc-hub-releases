@@ -57,7 +57,9 @@
       "optInUrl": "https://play.google.com/apps/testing/com.dptechlabs.pequemundos",
       "testerGroupUrl": "https://groups.google.com/g/dptechlabs-testers",
       "mandatory": true,
-      "minVersionCode": 4
+      "minVersionCode": 4,
+      "youtubeUrl": "https://youtu.be/VXjYttNtviA",
+      "youtubeId": "VXjYttNtviA"
     },
     {
       "id": "deadhorizon-android",
@@ -90,7 +92,9 @@
       "optInUrl": "https://play.google.com/apps/testing/com.dptechlabs.deadhorizon",
       "testerGroupUrl": "https://groups.google.com/g/dptechlabs-testers",
       "mandatory": true,
-      "minVersionCode": 4
+      "minVersionCode": 4,
+      "youtubeUrl": "https://youtu.be/-rE8jBGqALw",
+      "youtubeId": "-rE8jBGqALw"
     },
     {
       "id": "daly-aventura",
@@ -123,7 +127,9 @@
       "optInUrl": "https://play.google.com/apps/testing/com.daly.aventura",
       "testerGroupUrl": "https://groups.google.com/g/dptechlabs-testers",
       "mandatory": true,
-      "minVersionCode": 7
+      "minVersionCode": 7,
+      "youtubeUrl": "https://youtu.be/2xHndcJoCBc",
+      "youtubeId": "2xHndcJoCBc"
     },
     {
       "id": "que-falta-3d",
@@ -156,7 +162,9 @@
       "optInUrl": "https://play.google.com/apps/testing/com.dptechlabs.quefalta3d",
       "testerGroupUrl": "https://groups.google.com/g/dptechlabs-testers",
       "mandatory": true,
-      "minVersionCode": 22
+      "minVersionCode": 22,
+      "youtubeUrl": "https://youtu.be/xa1C2kLg1oU",
+      "youtubeId": "xa1C2kLg1oU"
     },
     {
       "id": "pizphone-pos-android",
@@ -189,7 +197,9 @@
       "optInUrl": "https://play.google.com/apps/testing/com.pizphone.repair",
       "testerGroupUrl": "https://groups.google.com/g/dptechlabs-testers",
       "mandatory": true,
-      "minVersionCode": 605
+      "minVersionCode": 605,
+      "youtubeUrl": "https://youtu.be/ctD55A5yw5A",
+      "youtubeId": "ctD55A5yw5A"
     },
     {
       "id": "pizphone-prestamos-android",
@@ -220,7 +230,9 @@
       ],
       "shortDesc": "Cartera de préstamos, cuotas, cobros en ruta y DataPréstamos.",
       "mandatory": true,
-      "minVersionCode": 604
+      "minVersionCode": 604,
+      "youtubeUrl": "https://youtu.be/fF1ztMnKzLU",
+      "youtubeId": "fF1ztMnKzLU"
     },
     {
       "id": "pizphone-salud-android",
@@ -251,7 +263,9 @@
       ],
       "shortDesc": "Expedientes clínicos, agenda de citas y facturación médica.",
       "mandatory": true,
-      "minVersionCode": 604
+      "minVersionCode": 604,
+      "youtubeUrl": "https://youtu.be/J7uzUO49V8I",
+      "youtubeId": "J7uzUO49V8I"
     },
     {
       "id": "pizphone-pc",
@@ -282,7 +296,9 @@
       ],
       "shortDesc": "Suite 3-en-1 Windows: POS, Préstamos y Centros Médicos ESC/POS.",
       "mandatory": true,
-      "minVersionCode": 5120
+      "minVersionCode": 5120,
+      "youtubeUrl": "https://youtu.be/3uR9U_-rCRs",
+      "youtubeId": "3uR9U_-rCRs"
     },
     {
       "id": "dpc-tools-pc",
@@ -313,7 +329,9 @@
       ],
       "shortDesc": "Suite USB para talleres: drivers, test hardware, Apple IPSW y flasheo.",
       "mandatory": true,
-      "minVersionCode": 120
+      "minVersionCode": 120,
+      "youtubeUrl": "https://youtu.be/64th6a_XN48",
+      "youtubeId": "64th6a_XN48"
     },
     {
       "id": "kingkong-sintetic-pc",
@@ -344,7 +362,9 @@
       ],
       "shortDesc": "Bot algorítmico 24/7 con IA para índices sintéticos en cTrader.",
       "mandatory": true,
-      "minVersionCode": 110
+      "minVersionCode": 110,
+      "youtubeUrl": "https://youtu.be/xNOlLilTENs",
+      "youtubeId": "xNOlLilTENs"
     },
     {
       "id": "deadhorizon-pc",
@@ -375,7 +395,9 @@
       ],
       "shortDesc": "Supervivencia 3D Vulkan para Windows PC con aldea y combate mocap.",
       "mandatory": true,
-      "minVersionCode": 520
+      "minVersionCode": 520,
+      "youtubeUrl": "https://youtu.be/-rE8jBGqALw",
+      "youtubeId": "-rE8jBGqALw"
     },
     {
       "id": "dragon-proccess-pc",
