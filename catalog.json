@@ -3,22 +3,22 @@
   "brand": "DPC Tech Labs",
   "website": "https://dpctechlabs.com",
   "whatsapp": "https://wa.me/18296516327",
-  "updatedAt": "2026-12-31T23:16:25",
+  "updatedAt": "2026-12-31T23:31:14",
   "githubRepo": "dpctechlabs/dpc-hub-releases",
   "catalogUrl": "https://raw.githubusercontent.com/dpctechlabs/dpc-hub-releases/main/catalog.json",
   "hubSelf": {
     "pc": {
-      "version": "1.1.0",
-      "versionCode": 2,
-      "downloadUrl": "https://github.com/dpctechlabs/dpc-hub-releases/releases/download/dpc-hub-pc-v1.1.0/DPC_TECH_LABS_HUB_Setup_1.1.0.exe",
-      "notes": "v1.1.0: Interfaz estilo Microsoft Store (Fluent Dark) con portadas y detalles limpios."
+      "version": "1.1.1",
+      "versionCode": 3,
+      "downloadUrl": "https://github.com/dpctechlabs/dpc-hub-releases/releases/download/dpc-hub-pc-v1.1.1/DPC_TECH_LABS_HUB_Setup_1.1.1.exe",
+      "notes": "v1.1.1: Nuevo icono azul distintivo PC HUB + interfaz Microsoft Store."
     },
     "android": {
       "packageId": "com.dptechlabs.hub",
-      "version": "1.1.1",
-      "versionCode": 3,
-      "downloadUrl": "https://github.com/dpctechlabs/dpc-hub-releases/releases/download/dpc-hub-android-v1.1.1/DPC_Tech_Labs_Hub_v1.1.1_API36.apk",
-      "notes": "v1.1.1: Google Play primero (inscripcion/redireccion directa) + APK directo opcional."
+      "version": "1.1.2",
+      "versionCode": 4,
+      "downloadUrl": "https://github.com/dpctechlabs/dpc-hub-releases/releases/download/dpc-hub-android-v1.1.2/DPC_Tech_Labs_Hub_v1.1.2_API36.apk",
+      "notes": "v1.1.2: Nuevo icono verde distintivo STORE + Google Play primero y APK directo."
     }
   },
   "items": [
