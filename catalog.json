@@ -3,9 +3,9 @@
   "brand": "DPC Tech Labs",
   "website": "https://dpctechlabs.com",
   "whatsapp": "https://wa.me/18296516327",
-  "updatedAt": "2026-12-31T22:40:34",
+  "updatedAt": "2026-12-31T22:54:16",
   "githubRepo": "dpctechlabs/dpc-hub-releases",
-  "catalogUrl": "https://dpctechlabs.com/hub-catalog.json",
+  "catalogUrl": "https://raw.githubusercontent.com/dpctechlabs/dpc-hub-releases/main/catalog.json",
   "hubSelf": {
     "pc": {
       "version": "1.0.0",
@@ -37,7 +37,7 @@
       "changelog": "v1.3.0: Voces alegres de niño y niña de caricatura, 5 canciones musicales interactivas, anuncio de cada modo y permisos Familias limpios.",
       "iconUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/web/media/pequemundos-icon.png",
       "coverUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/web/media/pequemundos-cover.jpg",
-      "downloadUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/PequeMundos_v1.3.0_API36.apk",
+      "downloadUrl": "https://github.com/dpctechlabs/dpc-hub-releases/releases/download/pequemundos-v1.3.0/PequeMundos_v1.3.0_API36.apk",
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.dptechlabs.pequemundos",
       "featured": true,
       "adFree": false,
@@ -46,15 +46,12 @@
           "version": "1.3.0",
           "versionCode": 4,
           "date": "2026-12-31",
-          "downloadUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/PequeMundos_v1.3.0_API36.apk"
-        },
-        {
-          "version": "1.2.0",
-          "versionCode": 3,
-          "date": "2026-12-31",
-          "downloadUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/PequeMundos_v1.2.0_API36.apk"
+          "downloadUrl": "https://github.com/dpctechlabs/dpc-hub-releases/releases/download/pequemundos-v1.3.0/PequeMundos_v1.3.0_API36.apk"
         }
-      ]
+      ],
+      "shortDesc": "Juego infantil para aprender a leer con voces de caricatura y canciones.",
+      "optInUrl": "https://play.google.com/apps/testing/com.dptechlabs.pequemundos",
+      "testerGroupUrl": "https://groups.google.com/g/dptechlabs-testers"
     },
     {
       "id": "deadhorizon-android",
@@ -71,7 +68,7 @@
       "changelog": "v5.2.0: Controles táctiles 360° mejorados, avatar 3D renovado, recompensas y optimización API 36.",
       "iconUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/web/media/deadhorizon-icon.png",
       "coverUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/web/media/deadhorizon-cover.jpg",
-      "downloadUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/DEADHORIZON_SHELTER_v5.2.0_Android.apk",
+      "downloadUrl": "https://github.com/dpctechlabs/dpc-hub-releases/releases/download/deadhorizon-android-v5.2.0/DEADHORIZON_SHELTER_v5.2.0_Android.apk",
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.dptechlabs.deadhorizon",
       "featured": true,
       "adFree": false,
@@ -80,15 +77,12 @@
           "version": "5.2.0",
           "versionCode": 4,
           "date": "2026-12-31",
-          "downloadUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/DEADHORIZON_SHELTER_v5.2.0_Android.apk"
-        },
-        {
-          "version": "5.1.0",
-          "versionCode": 3,
-          "date": "2026-12-31",
-          "downloadUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/DEADHORIZON_SHELTER_v5.1.0_Android.apk"
+          "downloadUrl": "https://github.com/dpctechlabs/dpc-hub-releases/releases/download/deadhorizon-android-v5.2.0/DEADHORIZON_SHELTER_v5.2.0_Android.apk"
         }
-      ]
+      ],
+      "shortDesc": "Supervivencia 3D Vulkan con combate mocap, aldea y 10 zonas.",
+      "optInUrl": "https://play.google.com/apps/testing/com.dptechlabs.deadhorizon",
+      "testerGroupUrl": "https://groups.google.com/g/dptechlabs-testers"
     },
     {
       "id": "daly-aventura",
@@ -105,7 +99,7 @@
       "changelog": "v2.4.0: Recompensas gratuitas en tienda (+60 monedas) y optimización Android 16 (API 36).",
       "iconUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/web/media/daly-icon.png",
       "coverUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/web/media/daly-cover.jpg",
-      "downloadUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/DalyAventura_v2.4.0_API36.apk",
+      "downloadUrl": "https://github.com/dpctechlabs/dpc-hub-releases/releases/download/daly-aventura-v2.4.0/DalyAventura_v2.4.0_API36.apk",
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.daly.aventura",
       "featured": true,
       "adFree": false,
@@ -114,9 +108,12 @@
           "version": "2.4.0",
           "versionCode": 7,
           "date": "2026-12-31",
-          "downloadUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/DalyAventura_v2.4.0_API36.apk"
+          "downloadUrl": "https://github.com/dpctechlabs/dpc-hub-releases/releases/download/daly-aventura-v2.4.0/DalyAventura_v2.4.0_API36.apk"
         }
-      ]
+      ],
+      "shortDesc": "Plataformas 2D con 10 mundos, 100 niveles, jefes y disparo de maíz.",
+      "optInUrl": "https://play.google.com/apps/testing/com.daly.aventura",
+      "testerGroupUrl": "https://groups.google.com/g/dptechlabs-testers"
     },
     {
       "id": "que-falta-3d",
@@ -133,7 +130,7 @@
       "changelog": "v1.8.1: Play Billing 8.0.0, monetización AdMob oficial y optimización Android 16 (API 36).",
       "iconUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/web/media/quefalta-icon.png",
       "coverUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/web/media/quefalta-cover.jpg",
-      "downloadUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/QueFalta3D_v1.8.0_Android.apk",
+      "downloadUrl": "https://github.com/dpctechlabs/dpc-hub-releases/releases/download/que-falta-3d-v1.8.1/QueFalta3D_DPTechLabs.apk",
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.dptechlabs.quefalta3d",
       "featured": false,
       "adFree": false,
@@ -142,9 +139,12 @@
           "version": "1.8.1",
           "versionCode": 22,
           "date": "2026-12-31",
-          "downloadUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/QueFalta3D_v1.8.0_Android.apk"
+          "downloadUrl": "https://github.com/dpctechlabs/dpc-hub-releases/releases/download/que-falta-3d-v1.8.1/QueFalta3D_DPTechLabs.apk"
         }
-      ]
+      ],
+      "shortDesc": "Puzzle 3D de observación y memoria con 4,000 niveles y vestuario.",
+      "optInUrl": "https://play.google.com/apps/testing/com.dptechlabs.quefalta3d",
+      "testerGroupUrl": "https://groups.google.com/g/dptechlabs-testers"
     },
     {
       "id": "pizphone-pos-android",
@@ -172,7 +172,10 @@
           "date": "2026-12-30",
           "downloadUrl": "https://sgflcbupzmcsyxswsbln.supabase.co/storage/v1/object/public/releases/PIZPHONE_REPAIR_ANDROID_v0.5.105.apk"
         }
-      ]
+      ],
+      "shortDesc": "Punto de Venta móvil, inventario y taller sincronizado con PC.",
+      "optInUrl": "https://play.google.com/apps/testing/com.pizphone.repair",
+      "testerGroupUrl": "https://groups.google.com/g/dptechlabs-testers"
     },
     {
       "id": "pizphone-prestamos-android",
@@ -200,7 +203,8 @@
           "date": "2026-12-30",
           "downloadUrl": "https://sgflcbupzmcsyxswsbln.supabase.co/storage/v1/object/public/releases/PIZPHONE_PRESTAMOS_ANDROID_v0.5.104.apk"
         }
-      ]
+      ],
+      "shortDesc": "Cartera de préstamos, cuotas, cobros en ruta y DataPréstamos."
     },
     {
       "id": "pizphone-salud-android",
@@ -228,7 +232,8 @@
           "date": "2026-12-30",
           "downloadUrl": "https://sgflcbupzmcsyxswsbln.supabase.co/storage/v1/object/public/releases/PIZPHONE_SALUD_ANDROID_v0.5.104.apk"
         }
-      ]
+      ],
+      "shortDesc": "Expedientes clínicos, agenda de citas y facturación médica."
     },
     {
       "id": "pizphone-pc",
@@ -256,7 +261,8 @@
           "date": "2026-12-30",
           "downloadUrl": "https://sgflcbupzmcsyxswsbln.supabase.co/storage/v1/object/public/releases/PIZPHONE_REPAIR_SOFTWARE_ADMINISTRATIVO_Setup_0.5.120.exe"
         }
-      ]
+      ],
+      "shortDesc": "Suite 3-en-1 Windows: POS, Préstamos y Centros Médicos ESC/POS."
     },
     {
       "id": "dpc-tools-pc",
@@ -273,7 +279,7 @@
       "changelog": "v1.2.0: Asistente automático de drivers USB, motor Apple IPSW y centro de modos en 1 clic.",
       "iconUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/web/media/dpctools-icon.png",
       "coverUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/web/media/dpctools-cover.jpg",
-      "downloadUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/DPC_TOOLS_PRO_Setup_1.2.0.exe",
+      "downloadUrl": "https://github.com/dpctechlabs/dpc-hub-releases/releases/download/dpc-tools-pc-v1.2.0/DPC_TOOLS_PRO_Setup_1.2.0.exe",
       "pageUrl": "https://dpctools.dpctechlabs.com",
       "featured": true,
       "adFree": true,
@@ -281,10 +287,11 @@
         {
           "version": "1.2.0",
           "versionCode": 120,
-          "date": "2026-12-30",
-          "downloadUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/DPC_TOOLS_PRO_Setup_1.2.0.exe"
+          "date": "2026-12-31",
+          "downloadUrl": "https://github.com/dpctechlabs/dpc-hub-releases/releases/download/dpc-tools-pc-v1.2.0/DPC_TOOLS_PRO_Setup_1.2.0.exe"
         }
-      ]
+      ],
+      "shortDesc": "Suite USB para talleres: drivers, test hardware, Apple IPSW y flasheo."
     },
     {
       "id": "kingkong-sintetic-pc",
@@ -301,7 +308,7 @@
       "changelog": "v1.1.0: Interfaz centralizada sin scroll, puente cBot local asíncrono y calendario mensual P/L.",
       "iconUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/web/media/kingkong-sintetic-icon.png",
       "coverUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/web/media/kingkong-sintetic-cover.jpg",
-      "downloadUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/KINGKONG_SINTETIC_INDICE_Setup_1.1.0.exe",
+      "downloadUrl": "https://github.com/dpctechlabs/dpc-hub-releases/releases/download/kingkong-sintetic-pc-v1.1.0/KINGKONG_SINTETIC_INDICE_Setup_1.1.0.exe",
       "pageUrl": "https://kingkong.dpctechlabs.com",
       "featured": true,
       "adFree": true,
@@ -310,9 +317,10 @@
           "version": "1.1.0",
           "versionCode": 110,
           "date": "2026-12-31",
-          "downloadUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/KINGKONG_SINTETIC_INDICE_Setup_1.1.0.exe"
+          "downloadUrl": "https://github.com/dpctechlabs/dpc-hub-releases/releases/download/kingkong-sintetic-pc-v1.1.0/KINGKONG_SINTETIC_INDICE_Setup_1.1.0.exe"
         }
-      ]
+      ],
+      "shortDesc": "Bot algorítmico 24/7 con IA para índices sintéticos en cTrader."
     },
     {
       "id": "deadhorizon-pc",
@@ -329,7 +337,7 @@
       "changelog": "v5.2.0: Paridad multiplataforma con Android, mejoras de controles 360° y creador de avatar 3D.",
       "iconUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/web/media/deadhorizon-icon.png",
       "coverUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/web/media/deadhorizon-cover.jpg",
-      "downloadUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/DEADHORIZON_SHELTER_Setup_5.2.0.exe",
+      "downloadUrl": "https://github.com/dpctechlabs/dpc-hub-releases/releases/download/deadhorizon-pc-v5.2.0/DEADHORIZON_SHELTER_Setup_5.2.0.exe",
       "pageUrl": "https://dpctechlabs.com/juegos",
       "featured": true,
       "adFree": true,
@@ -338,9 +346,10 @@
           "version": "5.2.0",
           "versionCode": 520,
           "date": "2026-12-31",
-          "downloadUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/DEADHORIZON_SHELTER_Setup_5.2.0.exe"
+          "downloadUrl": "https://github.com/dpctechlabs/dpc-hub-releases/releases/download/deadhorizon-pc-v5.2.0/DEADHORIZON_SHELTER_Setup_5.2.0.exe"
         }
-      ]
+      ],
+      "shortDesc": "Supervivencia 3D Vulkan para Windows PC con aldea y combate mocap."
     },
     {
       "id": "dragon-proccess-pc",
@@ -357,7 +366,7 @@
       "changelog": "v1.7.4: Validación SHA-256 segura y licenciamiento cloud.",
       "iconUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/web/media/dragon-icon.png",
       "coverUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/web/media/dragon-cover.jpg",
-      "downloadUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/Dragon_Proccess_V1_Setup.exe",
+      "downloadUrl": "https://github.com/dpctechlabs/dpc-hub-releases/releases/download/dragon-proccess-pc-v1.7.4/Dragon_Proccess_V1_Setup.exe",
       "pageUrl": "https://dpctechlabs.com/herramientas",
       "featured": false,
       "adFree": true,
@@ -365,10 +374,11 @@
         {
           "version": "1.7.4",
           "versionCode": 174,
-          "date": "2026-12-17",
-          "downloadUrl": "https://nbihxelhalviebixfnxu.supabase.co/storage/v1/object/public/releases/Dragon_Proccess_V1_Setup.exe"
+          "date": "2026-12-31",
+          "downloadUrl": "https://github.com/dpctechlabs/dpc-hub-releases/releases/download/dragon-proccess-pc-v1.7.4/Dragon_Proccess_V1_Setup.exe"
         }
-      ]
+      ],
+      "shortDesc": "Plataforma técnica Windows con validación SHA-256 en la nube."
     }
   ]
 }
