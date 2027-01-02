@@ -3,7 +3,7 @@
   "brand": "DPC Tech Labs",
   "website": "https://dpctechlabs.com",
   "whatsapp": "https://wa.me/18296516327",
-  "updatedAt": "2027-01-01T21:22:47",
+  "updatedAt": "2027-01-01T23:05:00",
   "githubRepo": "dpctechlabs/dpc-hub-releases",
   "catalogUrl": "https://raw.githubusercontent.com/dpctechlabs/dpc-hub-releases/main/catalog.json",
   "hubSelf": {
@@ -26,6 +26,37 @@
     }
   },
   "items": [
+    {
+      "id": "vortex-zero",
+      "name": "Vortex Zero — Battle Royale & 4v4",
+      "platform": "android",
+      "category": "juegos",
+      "badge": "MUNDO ABIERTO 3D • v1.0.0",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "packageId": "com.dptechlabs.vortexzero",
+      "sizeMb": 36.32,
+      "priceHint": "Gratis • Acceso Directo",
+      "shortDesc": "Shooter 3D Mundo Abierto Battle Royale (6 POIs, paracaídas, Rovers, Muro Holo) y Duelo Táctico 4v4.",
+      "summary": "Shooter 3D de Mundo Abierto en Godot 4.4 Vulkan Mobile: Isla Neo-Solstice con 6 POIs futuristas, salto en paracaídas holográfico, 6 Operadores HD mocap con habilidades activas, 6 armas con mira ADS/4x, Muro Holográfico desplegable, Rovers 4x4 conducibles, Tormenta EM, Cajas Aéreas y Duelo Táctico 4v4.",
+      "changelog": "v1.0.0: Estreno oficial en DPC Hub y dpctechlabs.com — Battle Royale Mundo Abierto + Duelo Táctico 4v4, Lobby 3D, Tienda/Armería 4 pestañas, Zona Segura y audio 100% único (API 36).",
+      "iconUrl": "https://raw.githubusercontent.com/dpctechlabs/dpc-hub-releases/main/web/media/vortex-zero-icon.png",
+      "coverUrl": "https://raw.githubusercontent.com/dpctechlabs/dpc-hub-releases/main/web/media/vortex-zero-cover.jpg",
+      "downloadUrl": "https://github.com/dpctechlabs/dpc-hub-releases/releases/download/vortex-zero-v1.0.0/VORTEX_ZERO_v1.0.0_Android.apk",
+      "playStoreUrl": "",
+      "featured": true,
+      "adFree": false,
+      "mandatory": true,
+      "minVersionCode": 1,
+      "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 1,
+          "date": "2027-01-01",
+          "downloadUrl": "https://github.com/dpctechlabs/dpc-hub-releases/releases/download/vortex-zero-v1.0.0/VORTEX_ZERO_v1.0.0_Android.apk"
+        }
+      ]
+    },
     {
       "id": "metro-dash-3d",
       "name": "Metro Dash 3D (Caribe Neón AAA)",
